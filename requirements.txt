@@ -1,0 +1,9 @@
+# Requirements for Zorgvinder Healthcare Chatbot
+playwright==1.48.0
+openai==1.54.0
+nest-asyncio==1.6.0
+fastapi==0.115.0
+uvicorn==0.32.0
+python-multipart==0.0.12
+uvicorn
+
